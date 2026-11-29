@@ -4,4 +4,4 @@ Data engineer building tools for spreadsheets, model decisions, and the terminal
 
 [Email](mailto:limepencil@kaist.ac.kr) · [LinkedIn](https://www.linkedin.com/in/limepencil)
 
-![Terminal profile showing Jaeyoung Shin's whoami output and top GitHub languages](./tui-profile.gif)
+![Terminal profile showing Jaeyoung Shin's whoami output, GitHub statistics, and top languages](./tui-profile.gif)

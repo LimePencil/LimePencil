@@ -114,6 +114,15 @@ function renderHtml(stats) {
         }
         .profile-value { color: var(--primary-color); font-weight: bold; }
 
+        .stats-card {
+            margin-top: 8px;
+        }
+
+        .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 16px;
+        }
+
         .language-row {
             font-family: var(--font-stack);
             white-space: pre-wrap;
@@ -193,6 +202,78 @@ function renderHtml(stats) {
                                     LinkedIn
                                 </span>
                                 <span class="profile-value" style="text-transform: none;">/in/limepencil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="terminal-card stats-card">
+                    <header>GitHub Statistics</header>
+                    <div>
+                        <div class="profile-rows stats-grid">
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#7ADDE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="4"></circle>
+                                        <line x1="1.05" y1="12" x2="7" y2="12"></line>
+                                        <line x1="17.01" y1="12" x2="22.96" y2="12"></line>
+                                    </svg>
+                                    Total Commits
+                                </span>
+                                <span class="profile-value">${stats.totalCommits}</span>
+                            </div>
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#F0A9DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    Followers
+                                </span>
+                                <span class="profile-value">${stats.followers}</span>
+                            </div>
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="var(--success-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="18" cy="18" r="3"></circle>
+                                        <circle cx="6" cy="6" r="3"></circle>
+                                        <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                                        <line x1="6" y1="9" x2="6" y2="21"></line>
+                                    </svg>
+                                    Pull Requests
+                                </span>
+                                <span class="profile-value">${stats.pullRequests}</span>
+                            </div>
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#F5A36C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+                                    </svg>
+                                    Current Streak
+                                </span>
+                                <span class="profile-value">${stats.currentStreak} d</span>
+                            </div>
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#F1D467" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                    </svg>
+                                    Stars Earned
+                                </span>
+                                <span class="profile-value">${stats.stars}</span>
+                            </div>
+                            <div class="profile-row">
+                                <span class="profile-label">
+                                    <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#A6A8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    Busiest Day
+                                </span>
+                                <span class="profile-value">${stats.busiestDay}</span>
                             </div>
                         </div>
                     </div>
