@@ -111,6 +111,7 @@ function renderHtml(stats) {
         }
         .profile-label svg {
             flex: none;
+            transform: translateY(-0.125em);
         }
         .profile-value { color: var(--primary-color); font-weight: bold; }
 
